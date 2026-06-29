@@ -1,4 +1,4 @@
-# assistente-futuro
+# Assistente-futuro
 Assistente pessoal de planejamento de carreira e futuro. Organize metas que evoluem com o tempo (sem perder o histórico), controle suas finanças com metas de economia vinculadas a objetivos, e receba sugestões de cursos/faculdades alinhadas ao que você quer hoje — mesmo que isso mude amanhã.
 # Assistente de Futuro
 
