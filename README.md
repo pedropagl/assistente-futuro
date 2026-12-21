@@ -30,22 +30,40 @@ A maioria dos planners de carreira assume que você vai definir um objetivo e se
 
 ## Stack técnica
 
-- **React** (hooks: `useState`, `useEffect`)
-- **lucide-react** para iconografia
-- Estilização inline (sem dependência de framework CSS)
-- Persistência de dados via storage key-value, isolada por usuário
+- **React 18** carregado por ESM (via esm.sh) com **htm** no lugar de JSX: sem build, sem `npm install`
+- CSS puro, sem framework
+- Persistência em `localStorage` (chave `assistente-futuro:v1`), tudo no navegador
 
 ## Como usar
 
-1. Abra o app
-2. Crie sua primeira meta de carreira na aba **Metas**
-3. Registre receitas e gastos na aba **Finanças** e crie uma meta de economia vinculada à sua meta de carreira
-4. Veja sugestões de cursos na aba **Cursos** com base na meta ativa, ou cadastre instituições que você está pesquisando
-5. Acompanhe sua evolução na aba **Linha do Tempo**
+**Online:** https://pedropagl.github.io/assistente-futuro/ (requer o GitHub Pages ativado).
+
+**Local:** o app usa módulos ES, então precisa de um servidor simples (abrir o arquivo direto não funciona):
+
+```bash
+git clone https://github.com/pedropagl/assistente-futuro.git
+cd assistente-futuro
+python -m http.server 8000
+# abra http://localhost:8000
+```
+
+1. Crie sua primeira meta de carreira na aba **Metas**
+2. Registre receitas e gastos na aba **Finanças** e crie uma meta de economia vinculada à meta de carreira
+3. Veja sugestões de cursos na aba **Cursos** com base na meta ativa, ou cadastre instituições que você está pesquisando
+4. Acompanhe sua evolução na aba **Linha do Tempo**
+
+## Estrutura
+
+```
+index.html      # página e import map
+src/app.js      # componentes e regras (metas, finanças, cursos, linha do tempo)
+src/style.css   # estilos
+```
 
 ## Limitações conhecidas
 
 - As sugestões de cursos por área são genéricas e não substituem uma pesquisa em fontes oficiais (e-MEC, INEP, SISU/ProUni) para dados de notas de corte, valores e reconhecimento do MEC.
+- Os dados ficam só no navegador: limpar os dados do site ou trocar de dispositivo apaga tudo.
 - Não há integração automática com bases de dados externas de instituições de ensino.
 
 ## Roadmap (ideias futuras)
@@ -58,8 +76,6 @@ A maioria dos planners de carreira assume que você vai definir um objetivo e se
 ## Status
 
 Projeto pessoal em desenvolvimento contínuo.
-
-> Nota: o código-fonte do app ainda não foi publicado neste repositório.
 
 ## Licença
 
