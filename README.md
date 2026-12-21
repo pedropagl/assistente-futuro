@@ -1,5 +1,3 @@
-# Assistente-futuro
-Assistente pessoal de planejamento de carreira e futuro. Organize metas que evoluem com o tempo (sem perder o histórico), controle suas finanças com metas de economia vinculadas a objetivos, e receba sugestões de cursos/faculdades alinhadas ao que você quer hoje — mesmo que isso mude amanhã.
 # Assistente de Futuro
 
 Assistente pessoal de planejamento de carreira e futuro. Organize metas que evoluem com o tempo (sem perder o histórico), controle suas finanças com metas de economia vinculadas a objetivos, e receba sugestões de cursos/faculdades alinhadas ao que você quer hoje — mesmo que isso mude amanhã.
@@ -61,6 +59,8 @@ A maioria dos planners de carreira assume que você vai definir um objetivo e se
 
 Projeto pessoal em desenvolvimento contínuo.
 
+> Nota: o código-fonte do app ainda não foi publicado neste repositório.
+
 ## Licença
 
-Defina aqui a licença do projeto (ex: MIT).
+[MIT](LICENSE)
